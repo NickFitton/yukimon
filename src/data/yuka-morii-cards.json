@@ -1,0 +1,4223 @@
+[
+  {
+    "id": "neo2-37",
+    "name": "Corsola",
+    "pokedexNumber": 222,
+    "pokedexNumbers": [
+      222
+    ],
+    "set": "Neo Discovery",
+    "setId": "neo2",
+    "series": "Neo",
+    "number": "37",
+    "rarity": "Uncommon",
+    "publishedAt": "2001-06-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo2/37.png",
+      "large": "https://images.pokemontcg.io/neo2/37_hires.png"
+    }
+  },
+  {
+    "id": "neo2-53",
+    "name": "Caterpie",
+    "pokedexNumber": 10,
+    "pokedexNumbers": [
+      10
+    ],
+    "set": "Neo Discovery",
+    "setId": "neo2",
+    "series": "Neo",
+    "number": "53",
+    "rarity": "Common",
+    "publishedAt": "2001-06-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo2/53.png",
+      "large": "https://images.pokemontcg.io/neo2/53_hires.png"
+    }
+  },
+  {
+    "id": "neo2-56",
+    "name": "Kabuto",
+    "pokedexNumber": 140,
+    "pokedexNumbers": [
+      140
+    ],
+    "set": "Neo Discovery",
+    "setId": "neo2",
+    "series": "Neo",
+    "number": "56",
+    "rarity": "Common",
+    "publishedAt": "2001-06-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo2/56.png",
+      "large": "https://images.pokemontcg.io/neo2/56_hires.png"
+    }
+  },
+  {
+    "id": "neo2-60",
+    "name": "Omanyte",
+    "pokedexNumber": 138,
+    "pokedexNumbers": [
+      138
+    ],
+    "set": "Neo Discovery",
+    "setId": "neo2",
+    "series": "Neo",
+    "number": "60",
+    "rarity": "Common",
+    "publishedAt": "2001-06-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo2/60.png",
+      "large": "https://images.pokemontcg.io/neo2/60_hires.png"
+    }
+  },
+  {
+    "id": "neo3-2",
+    "name": "Blissey",
+    "pokedexNumber": 242,
+    "pokedexNumbers": [
+      242
+    ],
+    "set": "Neo Revelation",
+    "setId": "neo3",
+    "series": "Neo",
+    "number": "2",
+    "rarity": "Rare Holo",
+    "publishedAt": "2001-09-21",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo3/2.png",
+      "large": "https://images.pokemontcg.io/neo3/2_hires.png"
+    }
+  },
+  {
+    "id": "neo3-45",
+    "name": "Goldeen",
+    "pokedexNumber": 118,
+    "pokedexNumbers": [
+      118
+    ],
+    "set": "Neo Revelation",
+    "setId": "neo3",
+    "series": "Neo",
+    "number": "45",
+    "rarity": "Common",
+    "publishedAt": "2001-09-21",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo3/45.png",
+      "large": "https://images.pokemontcg.io/neo3/45_hires.png"
+    }
+  },
+  {
+    "id": "neo3-48",
+    "name": "Quagsire",
+    "pokedexNumber": 195,
+    "pokedexNumbers": [
+      195
+    ],
+    "set": "Neo Revelation",
+    "setId": "neo3",
+    "series": "Neo",
+    "number": "48",
+    "rarity": "Common",
+    "publishedAt": "2001-09-21",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo3/48.png",
+      "large": "https://images.pokemontcg.io/neo3/48_hires.png"
+    }
+  },
+  {
+    "id": "neo3-51",
+    "name": "Shuckle",
+    "pokedexNumber": 213,
+    "pokedexNumbers": [
+      213
+    ],
+    "set": "Neo Revelation",
+    "setId": "neo3",
+    "series": "Neo",
+    "number": "51",
+    "rarity": "Common",
+    "publishedAt": "2001-09-21",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo3/51.png",
+      "large": "https://images.pokemontcg.io/neo3/51_hires.png"
+    }
+  },
+  {
+    "id": "neo4-13",
+    "name": "Light Azumarill",
+    "pokedexNumber": 184,
+    "pokedexNumbers": [
+      184
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "13",
+    "rarity": "Rare Holo",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/13.png",
+      "large": "https://images.pokemontcg.io/neo4/13_hires.png"
+    }
+  },
+  {
+    "id": "neo4-31",
+    "name": "Chansey",
+    "pokedexNumber": 113,
+    "pokedexNumbers": [
+      113
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "31",
+    "rarity": "Uncommon",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/31.png",
+      "large": "https://images.pokemontcg.io/neo4/31_hires.png"
+    }
+  },
+  {
+    "id": "neo4-44",
+    "name": "Jigglypuff",
+    "pokedexNumber": 39,
+    "pokedexNumbers": [
+      39
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "44",
+    "rarity": "Uncommon",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/44.png",
+      "large": "https://images.pokemontcg.io/neo4/44_hires.png"
+    }
+  },
+  {
+    "id": "neo4-56",
+    "name": "Togepi",
+    "pokedexNumber": 175,
+    "pokedexNumbers": [
+      175
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "56",
+    "rarity": "Uncommon",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/56.png",
+      "large": "https://images.pokemontcg.io/neo4/56_hires.png"
+    }
+  },
+  {
+    "id": "neo4-63",
+    "name": "Dratini",
+    "pokedexNumber": 147,
+    "pokedexNumbers": [
+      147
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "63",
+    "rarity": "Common",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/63.png",
+      "large": "https://images.pokemontcg.io/neo4/63_hires.png"
+    }
+  },
+  {
+    "id": "neo4-66",
+    "name": "Girafarig",
+    "pokedexNumber": 203,
+    "pokedexNumbers": [
+      203
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "66",
+    "rarity": "Common",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/66.png",
+      "large": "https://images.pokemontcg.io/neo4/66_hires.png"
+    }
+  },
+  {
+    "id": "neo4-79",
+    "name": "Psyduck",
+    "pokedexNumber": 54,
+    "pokedexNumbers": [
+      54
+    ],
+    "set": "Neo Destiny",
+    "setId": "neo4",
+    "series": "Neo",
+    "number": "79",
+    "rarity": "Common",
+    "publishedAt": "2002-02-28",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/neo4/79.png",
+      "large": "https://images.pokemontcg.io/neo4/79_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-24",
+    "name": "Poliwrath",
+    "pokedexNumber": 62,
+    "pokedexNumbers": [
+      62
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "24",
+    "rarity": "Rare Holo",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/24.png",
+      "large": "https://images.pokemontcg.io/ecard1/24_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-60",
+    "name": "Poliwrath",
+    "pokedexNumber": 62,
+    "pokedexNumbers": [
+      62
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "60",
+    "rarity": "Rare",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/60.png",
+      "large": "https://images.pokemontcg.io/ecard1/60_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-89",
+    "name": "Poliwhirl",
+    "pokedexNumber": 61,
+    "pokedexNumbers": [
+      61
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "89",
+    "rarity": "Uncommon",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/89.png",
+      "large": "https://images.pokemontcg.io/ecard1/89_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-125",
+    "name": "Poliwag",
+    "pokedexNumber": 60,
+    "pokedexNumbers": [
+      60
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "125",
+    "rarity": "Common",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/125.png",
+      "large": "https://images.pokemontcg.io/ecard1/125_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-128",
+    "name": "Rattata",
+    "pokedexNumber": 19,
+    "pokedexNumbers": [
+      19
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "128",
+    "rarity": "Common",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/128.png",
+      "large": "https://images.pokemontcg.io/ecard1/128_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-131",
+    "name": "Squirtle",
+    "pokedexNumber": 7,
+    "pokedexNumbers": [
+      7
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "131",
+    "rarity": "Common",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/131.png",
+      "large": "https://images.pokemontcg.io/ecard1/131_hires.png"
+    }
+  },
+  {
+    "id": "ecard1-136",
+    "name": "Vulpix",
+    "pokedexNumber": 37,
+    "pokedexNumbers": [
+      37
+    ],
+    "set": "Expedition Base Set",
+    "setId": "ecard1",
+    "series": "E-Card",
+    "number": "136",
+    "rarity": "Common",
+    "publishedAt": "2002-09-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard1/136.png",
+      "large": "https://images.pokemontcg.io/ecard1/136_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-17",
+    "name": "Jumpluff",
+    "pokedexNumber": 189,
+    "pokedexNumbers": [
+      189
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "17",
+    "rarity": "Rare",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/17.png",
+      "large": "https://images.pokemontcg.io/ecard2/17_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-21",
+    "name": "Lanturn",
+    "pokedexNumber": 171,
+    "pokedexNumbers": [
+      171
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "21",
+    "rarity": "Rare",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/21.png",
+      "large": "https://images.pokemontcg.io/ecard2/21_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-60",
+    "name": "Skiploom",
+    "pokedexNumber": 188,
+    "pokedexNumbers": [
+      188
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "60",
+    "rarity": "Uncommon",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/60.png",
+      "large": "https://images.pokemontcg.io/ecard2/60_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-70",
+    "name": "Chinchou",
+    "pokedexNumber": 170,
+    "pokedexNumbers": [
+      170
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "70",
+    "rarity": "Common",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/70.png",
+      "large": "https://images.pokemontcg.io/ecard2/70_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-83",
+    "name": "Hoppip",
+    "pokedexNumber": 187,
+    "pokedexNumbers": [
+      187
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "83",
+    "rarity": "Common",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/83.png",
+      "large": "https://images.pokemontcg.io/ecard2/83_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-90",
+    "name": "Lickitung",
+    "pokedexNumber": 108,
+    "pokedexNumbers": [
+      108
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "90",
+    "rarity": "Common",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/90.png",
+      "large": "https://images.pokemontcg.io/ecard2/90_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-H13",
+    "name": "Jumpluff",
+    "pokedexNumber": 189,
+    "pokedexNumbers": [
+      189
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "H13",
+    "rarity": "Rare Holo",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/H13.png",
+      "large": "https://images.pokemontcg.io/ecard2/H13_hires.png"
+    }
+  },
+  {
+    "id": "ecard2-H15",
+    "name": "Lanturn",
+    "pokedexNumber": 171,
+    "pokedexNumbers": [
+      171
+    ],
+    "set": "Aquapolis",
+    "setId": "ecard2",
+    "series": "E-Card",
+    "number": "H15",
+    "rarity": "Rare Holo",
+    "publishedAt": "2003-01-15",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard2/H15.png",
+      "large": "https://images.pokemontcg.io/ecard2/H15_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-24",
+    "name": "Piloswine",
+    "pokedexNumber": 221,
+    "pokedexNumbers": [
+      221
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "24",
+    "rarity": "Rare",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/24.png",
+      "large": "https://images.pokemontcg.io/ecard3/24_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-27",
+    "name": "Raichu",
+    "pokedexNumber": 26,
+    "pokedexNumbers": [
+      26
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "27",
+    "rarity": "Rare",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/27.png",
+      "large": "https://images.pokemontcg.io/ecard3/27_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-53",
+    "name": "Dunsparce",
+    "pokedexNumber": 206,
+    "pokedexNumbers": [
+      206
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "53",
+    "rarity": "Common",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/53.png",
+      "large": "https://images.pokemontcg.io/ecard3/53_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-84",
+    "name": "Pikachu",
+    "pokedexNumber": 25,
+    "pokedexNumbers": [
+      25
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "84",
+    "rarity": "Common",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/84.png",
+      "large": "https://images.pokemontcg.io/ecard3/84_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-107",
+    "name": "Swinub",
+    "pokedexNumber": 220,
+    "pokedexNumbers": [
+      220
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "107",
+    "rarity": "Common",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/107.png",
+      "large": "https://images.pokemontcg.io/ecard3/107_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-H22",
+    "name": "Piloswine",
+    "pokedexNumber": 221,
+    "pokedexNumbers": [
+      221
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "H22",
+    "rarity": "Rare Holo",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/H22.png",
+      "large": "https://images.pokemontcg.io/ecard3/H22_hires.png"
+    }
+  },
+  {
+    "id": "ecard3-H25",
+    "name": "Raichu",
+    "pokedexNumber": 26,
+    "pokedexNumbers": [
+      26
+    ],
+    "set": "Skyridge",
+    "setId": "ecard3",
+    "series": "E-Card",
+    "number": "H25",
+    "rarity": "Rare Holo",
+    "publishedAt": "2003-05-12",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ecard3/H25.png",
+      "large": "https://images.pokemontcg.io/ecard3/H25_hires.png"
+    }
+  },
+  {
+    "id": "ex3-41",
+    "name": "Shelgon",
+    "pokedexNumber": 372,
+    "pokedexNumbers": [
+      372
+    ],
+    "set": "Dragon",
+    "setId": "ex3",
+    "series": "EX",
+    "number": "41",
+    "rarity": "Uncommon",
+    "publishedAt": "2003-11-24",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex3/41.png",
+      "large": "https://images.pokemontcg.io/ex3/41_hires.png"
+    }
+  },
+  {
+    "id": "ex3-57",
+    "name": "Grimer",
+    "pokedexNumber": 88,
+    "pokedexNumbers": [
+      88
+    ],
+    "set": "Dragon",
+    "setId": "ex3",
+    "series": "EX",
+    "number": "57",
+    "rarity": "Common",
+    "publishedAt": "2003-11-24",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex3/57.png",
+      "large": "https://images.pokemontcg.io/ex3/57_hires.png"
+    }
+  },
+  {
+    "id": "ex3-69",
+    "name": "Numel",
+    "pokedexNumber": 322,
+    "pokedexNumbers": [
+      322
+    ],
+    "set": "Dragon",
+    "setId": "ex3",
+    "series": "EX",
+    "number": "69",
+    "rarity": "Common",
+    "publishedAt": "2003-11-24",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex3/69.png",
+      "large": "https://images.pokemontcg.io/ex3/69_hires.png"
+    }
+  },
+  {
+    "id": "ex3-78",
+    "name": "Trapinch",
+    "pokedexNumber": 328,
+    "pokedexNumbers": [
+      328
+    ],
+    "set": "Dragon",
+    "setId": "ex3",
+    "series": "EX",
+    "number": "78",
+    "rarity": "Common",
+    "publishedAt": "2003-11-24",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex3/78.png",
+      "large": "https://images.pokemontcg.io/ex3/78_hires.png"
+    }
+  },
+  {
+    "id": "tk1a-5",
+    "name": "Numel",
+    "pokedexNumber": 322,
+    "pokedexNumbers": [
+      322
+    ],
+    "set": "EX Trainer Kit Latias",
+    "setId": "tk1a",
+    "series": "EX",
+    "number": "5",
+    "rarity": null,
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/tk1a/5.png",
+      "large": "https://images.pokemontcg.io/tk1a/5_hires.png"
+    }
+  },
+  {
+    "id": "ex5-16",
+    "name": "Bellossom",
+    "pokedexNumber": 182,
+    "pokedexNumbers": [
+      182
+    ],
+    "set": "Hidden Legends",
+    "setId": "ex5",
+    "series": "EX",
+    "number": "16",
+    "rarity": "Rare",
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex5/16.png",
+      "large": "https://images.pokemontcg.io/ex5/16_hires.png"
+    }
+  },
+  {
+    "id": "ex5-35",
+    "name": "Gloom",
+    "pokedexNumber": 44,
+    "pokedexNumbers": [
+      44
+    ],
+    "set": "Hidden Legends",
+    "setId": "ex5",
+    "series": "EX",
+    "number": "35",
+    "rarity": "Uncommon",
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex5/35.png",
+      "large": "https://images.pokemontcg.io/ex5/35_hires.png"
+    }
+  },
+  {
+    "id": "ex5-50",
+    "name": "Swalot",
+    "pokedexNumber": 317,
+    "pokedexNumbers": [
+      317
+    ],
+    "set": "Hidden Legends",
+    "setId": "ex5",
+    "series": "EX",
+    "number": "50",
+    "rarity": "Uncommon",
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex5/50.png",
+      "large": "https://images.pokemontcg.io/ex5/50_hires.png"
+    }
+  },
+  {
+    "id": "ex5-62",
+    "name": "Gulpin",
+    "pokedexNumber": 316,
+    "pokedexNumbers": [
+      316
+    ],
+    "set": "Hidden Legends",
+    "setId": "ex5",
+    "series": "EX",
+    "number": "62",
+    "rarity": "Common",
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex5/62.png",
+      "large": "https://images.pokemontcg.io/ex5/62_hires.png"
+    }
+  },
+  {
+    "id": "ex5-68",
+    "name": "Oddish",
+    "pokedexNumber": 43,
+    "pokedexNumbers": [
+      43
+    ],
+    "set": "Hidden Legends",
+    "setId": "ex5",
+    "series": "EX",
+    "number": "68",
+    "rarity": "Common",
+    "publishedAt": "2004-06-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex5/68.png",
+      "large": "https://images.pokemontcg.io/ex5/68_hires.png"
+    }
+  },
+  {
+    "id": "ex6-14",
+    "name": "Slowbro",
+    "pokedexNumber": 80,
+    "pokedexNumbers": [
+      80
+    ],
+    "set": "FireRed & LeafGreen",
+    "setId": "ex6",
+    "series": "EX",
+    "number": "14",
+    "rarity": "Rare Holo",
+    "publishedAt": "2004-09-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex6/14.png",
+      "large": "https://images.pokemontcg.io/ex6/14_hires.png"
+    }
+  },
+  {
+    "id": "ex6-30",
+    "name": "Tangela",
+    "pokedexNumber": 114,
+    "pokedexNumbers": [
+      114
+    ],
+    "set": "FireRed & LeafGreen",
+    "setId": "ex6",
+    "series": "EX",
+    "number": "30",
+    "rarity": "Rare",
+    "publishedAt": "2004-09-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex6/30.png",
+      "large": "https://images.pokemontcg.io/ex6/30_hires.png"
+    }
+  },
+  {
+    "id": "ex6-43",
+    "name": "Parasect",
+    "pokedexNumber": 47,
+    "pokedexNumbers": [
+      47
+    ],
+    "set": "FireRed & LeafGreen",
+    "setId": "ex6",
+    "series": "EX",
+    "number": "43",
+    "rarity": "Uncommon",
+    "publishedAt": "2004-09-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex6/43.png",
+      "large": "https://images.pokemontcg.io/ex6/43_hires.png"
+    }
+  },
+  {
+    "id": "ex6-72",
+    "name": "Paras",
+    "pokedexNumber": 46,
+    "pokedexNumbers": [
+      46
+    ],
+    "set": "FireRed & LeafGreen",
+    "setId": "ex6",
+    "series": "EX",
+    "number": "72",
+    "rarity": "Common",
+    "publishedAt": "2004-09-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex6/72.png",
+      "large": "https://images.pokemontcg.io/ex6/72_hires.png"
+    }
+  },
+  {
+    "id": "ex6-80",
+    "name": "Slowpoke",
+    "pokedexNumber": 79,
+    "pokedexNumbers": [
+      79
+    ],
+    "set": "FireRed & LeafGreen",
+    "setId": "ex6",
+    "series": "EX",
+    "number": "80",
+    "rarity": "Common",
+    "publishedAt": "2004-09-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex6/80.png",
+      "large": "https://images.pokemontcg.io/ex6/80_hires.png"
+    }
+  },
+  {
+    "id": "ex7-21",
+    "name": "Delibird",
+    "pokedexNumber": 225,
+    "pokedexNumbers": [
+      225
+    ],
+    "set": "Team Rocket Returns",
+    "setId": "ex7",
+    "series": "EX",
+    "number": "21",
+    "rarity": "Rare",
+    "publishedAt": "2004-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex7/21.png",
+      "large": "https://images.pokemontcg.io/ex7/21_hires.png"
+    }
+  },
+  {
+    "id": "ex7-22",
+    "name": "Furret",
+    "pokedexNumber": 162,
+    "pokedexNumbers": [
+      162
+    ],
+    "set": "Team Rocket Returns",
+    "setId": "ex7",
+    "series": "EX",
+    "number": "22",
+    "rarity": "Rare",
+    "publishedAt": "2004-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex7/22.png",
+      "large": "https://images.pokemontcg.io/ex7/22_hires.png"
+    }
+  },
+  {
+    "id": "ex7-75",
+    "name": "Sentret",
+    "pokedexNumber": 161,
+    "pokedexNumbers": [
+      161
+    ],
+    "set": "Team Rocket Returns",
+    "setId": "ex7",
+    "series": "EX",
+    "number": "75",
+    "rarity": "Common",
+    "publishedAt": "2004-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex7/75.png",
+      "large": "https://images.pokemontcg.io/ex7/75_hires.png"
+    }
+  },
+  {
+    "id": "ex7-78",
+    "name": "Spinarak",
+    "pokedexNumber": 167,
+    "pokedexNumbers": [
+      167
+    ],
+    "set": "Team Rocket Returns",
+    "setId": "ex7",
+    "series": "EX",
+    "number": "78",
+    "rarity": "Common",
+    "publishedAt": "2004-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex7/78.png",
+      "large": "https://images.pokemontcg.io/ex7/78_hires.png"
+    }
+  },
+  {
+    "id": "ex8-29",
+    "name": "Xatu",
+    "pokedexNumber": 178,
+    "pokedexNumbers": [
+      178
+    ],
+    "set": "Deoxys",
+    "setId": "ex8",
+    "series": "EX",
+    "number": "29",
+    "rarity": "Rare",
+    "publishedAt": "2005-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex8/29.png",
+      "large": "https://images.pokemontcg.io/ex8/29_hires.png"
+    }
+  },
+  {
+    "id": "ex8-30",
+    "name": "Donphan",
+    "pokedexNumber": 232,
+    "pokedexNumbers": [
+      232
+    ],
+    "set": "Deoxys",
+    "setId": "ex8",
+    "series": "EX",
+    "number": "30",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex8/30.png",
+      "large": "https://images.pokemontcg.io/ex8/30_hires.png"
+    }
+  },
+  {
+    "id": "ex8-66",
+    "name": "Natu",
+    "pokedexNumber": 177,
+    "pokedexNumbers": [
+      177
+    ],
+    "set": "Deoxys",
+    "setId": "ex8",
+    "series": "EX",
+    "number": "66",
+    "rarity": "Common",
+    "publishedAt": "2005-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex8/66.png",
+      "large": "https://images.pokemontcg.io/ex8/66_hires.png"
+    }
+  },
+  {
+    "id": "ex8-69",
+    "name": "Phanpy",
+    "pokedexNumber": 231,
+    "pokedexNumbers": [
+      231
+    ],
+    "set": "Deoxys",
+    "setId": "ex8",
+    "series": "EX",
+    "number": "69",
+    "rarity": "Common",
+    "publishedAt": "2005-02-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex8/69.png",
+      "large": "https://images.pokemontcg.io/ex8/69_hires.png"
+    }
+  },
+  {
+    "id": "ex9-24",
+    "name": "Claydol",
+    "pokedexNumber": 344,
+    "pokedexNumbers": [
+      344
+    ],
+    "set": "Emerald",
+    "setId": "ex9",
+    "series": "EX",
+    "number": "24",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-05-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex9/24.png",
+      "large": "https://images.pokemontcg.io/ex9/24_hires.png"
+    }
+  },
+  {
+    "id": "ex9-34",
+    "name": "Linoone",
+    "pokedexNumber": 264,
+    "pokedexNumbers": [
+      264
+    ],
+    "set": "Emerald",
+    "setId": "ex9",
+    "series": "EX",
+    "number": "34",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-05-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex9/34.png",
+      "large": "https://images.pokemontcg.io/ex9/34_hires.png"
+    }
+  },
+  {
+    "id": "ex9-43",
+    "name": "Baltoy",
+    "pokedexNumber": 343,
+    "pokedexNumbers": [
+      343
+    ],
+    "set": "Emerald",
+    "setId": "ex9",
+    "series": "EX",
+    "number": "43",
+    "rarity": "Common",
+    "publishedAt": "2005-05-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex9/43.png",
+      "large": "https://images.pokemontcg.io/ex9/43_hires.png"
+    }
+  },
+  {
+    "id": "ex9-74",
+    "name": "Zigzagoon",
+    "pokedexNumber": 263,
+    "pokedexNumbers": [
+      263
+    ],
+    "set": "Emerald",
+    "setId": "ex9",
+    "series": "EX",
+    "number": "74",
+    "rarity": "Common",
+    "publishedAt": "2005-05-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex9/74.png",
+      "large": "https://images.pokemontcg.io/ex9/74_hires.png"
+    }
+  },
+  {
+    "id": "pop2-16",
+    "name": "Pikachu",
+    "pokedexNumber": 25,
+    "pokedexNumbers": [
+      25
+    ],
+    "set": "POP Series 2",
+    "setId": "pop2",
+    "series": "POP",
+    "number": "16",
+    "rarity": "Common",
+    "publishedAt": "2005-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pop2/16.png",
+      "large": "https://images.pokemontcg.io/pop2/16_hires.png"
+    }
+  },
+  {
+    "id": "ex10-21",
+    "name": "Cleffa",
+    "pokedexNumber": 173,
+    "pokedexNumbers": [
+      173
+    ],
+    "set": "Unseen Forces",
+    "setId": "ex10",
+    "series": "EX",
+    "number": "21",
+    "rarity": "Rare",
+    "publishedAt": "2005-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex10/21.png",
+      "large": "https://images.pokemontcg.io/ex10/21_hires.png"
+    }
+  },
+  {
+    "id": "ex10-23",
+    "name": "Elekid",
+    "pokedexNumber": 239,
+    "pokedexNumbers": [
+      239
+    ],
+    "set": "Unseen Forces",
+    "setId": "ex10",
+    "series": "EX",
+    "number": "23",
+    "rarity": "Rare",
+    "publishedAt": "2005-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex10/23.png",
+      "large": "https://images.pokemontcg.io/ex10/23_hires.png"
+    }
+  },
+  {
+    "id": "ex10-31",
+    "name": "Smoochum",
+    "pokedexNumber": 238,
+    "pokedexNumbers": [
+      238
+    ],
+    "set": "Unseen Forces",
+    "setId": "ex10",
+    "series": "EX",
+    "number": "31",
+    "rarity": "Rare",
+    "publishedAt": "2005-08-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex10/31.png",
+      "large": "https://images.pokemontcg.io/ex10/31_hires.png"
+    }
+  },
+  {
+    "id": "ex10-33",
+    "name": "Tyrogue",
+    "pokedexNumber": 236,
+    "pokedexNumbers": [
+      236
+    ],
+    "set": "Unseen Forces",
+    "setId": "ex10",
+    "series": "EX",
+    "number": "33",
+    "rarity": "Rare",
+    "publishedAt": "2005-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex10/33.png",
+      "large": "https://images.pokemontcg.io/ex10/33_hires.png"
+    }
+  },
+  {
+    "id": "ex11-35",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "35",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/35.png",
+      "large": "https://images.pokemontcg.io/ex11/35_hires.png"
+    }
+  },
+  {
+    "id": "ex11-36",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "36",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/36.png",
+      "large": "https://images.pokemontcg.io/ex11/36_hires.png"
+    }
+  },
+  {
+    "id": "ex11-37",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "37",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/37.png",
+      "large": "https://images.pokemontcg.io/ex11/37_hires.png"
+    }
+  },
+  {
+    "id": "ex11-38",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "38",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/38.png",
+      "large": "https://images.pokemontcg.io/ex11/38_hires.png"
+    }
+  },
+  {
+    "id": "ex11-39",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "39",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/39.png",
+      "large": "https://images.pokemontcg.io/ex11/39_hires.png"
+    }
+  },
+  {
+    "id": "ex11-40",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "40",
+    "rarity": "Uncommon",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/40.png",
+      "large": "https://images.pokemontcg.io/ex11/40_hires.png"
+    }
+  },
+  {
+    "id": "ex11-61",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "61",
+    "rarity": "Common",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/61.png",
+      "large": "https://images.pokemontcg.io/ex11/61_hires.png"
+    }
+  },
+  {
+    "id": "ex11-62",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "62",
+    "rarity": "Common",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/62.png",
+      "large": "https://images.pokemontcg.io/ex11/62_hires.png"
+    }
+  },
+  {
+    "id": "ex11-63",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "63",
+    "rarity": "Common",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/63.png",
+      "large": "https://images.pokemontcg.io/ex11/63_hires.png"
+    }
+  },
+  {
+    "id": "ex11-64",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "Delta Species",
+    "setId": "ex11",
+    "series": "EX",
+    "number": "64",
+    "rarity": "Common",
+    "publishedAt": "2005-10-31",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex11/64.png",
+      "large": "https://images.pokemontcg.io/ex11/64_hires.png"
+    }
+  },
+  {
+    "id": "ex12-58",
+    "name": "Magby",
+    "pokedexNumber": 240,
+    "pokedexNumbers": [
+      240
+    ],
+    "set": "Legend Maker",
+    "setId": "ex12",
+    "series": "EX",
+    "number": "58",
+    "rarity": "Common",
+    "publishedAt": "2006-02-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex12/58.png",
+      "large": "https://images.pokemontcg.io/ex12/58_hires.png"
+    }
+  },
+  {
+    "id": "ex12-61",
+    "name": "Seedot",
+    "pokedexNumber": 273,
+    "pokedexNumbers": [
+      273
+    ],
+    "set": "Legend Maker",
+    "setId": "ex12",
+    "series": "EX",
+    "number": "61",
+    "rarity": "Common",
+    "publishedAt": "2006-02-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex12/61.png",
+      "large": "https://images.pokemontcg.io/ex12/61_hires.png"
+    }
+  },
+  {
+    "id": "ex12-71",
+    "name": "Wynaut",
+    "pokedexNumber": 360,
+    "pokedexNumbers": [
+      360
+    ],
+    "set": "Legend Maker",
+    "setId": "ex12",
+    "series": "EX",
+    "number": "71",
+    "rarity": "Common",
+    "publishedAt": "2006-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex12/71.png",
+      "large": "https://images.pokemontcg.io/ex12/71_hires.png"
+    }
+  },
+  {
+    "id": "pop3-12",
+    "name": "Ditto",
+    "pokedexNumber": 132,
+    "pokedexNumbers": [
+      132
+    ],
+    "set": "POP Series 3",
+    "setId": "pop3",
+    "series": "POP",
+    "number": "12",
+    "rarity": "Common",
+    "publishedAt": "2006-04-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pop3/12.png",
+      "large": "https://images.pokemontcg.io/pop3/12_hires.png"
+    }
+  },
+  {
+    "id": "ex15-27",
+    "name": "Croconaw δ",
+    "pokedexNumber": 159,
+    "pokedexNumbers": [
+      159
+    ],
+    "set": "Dragon Frontiers",
+    "setId": "ex15",
+    "series": "EX",
+    "number": "27",
+    "rarity": "Uncommon",
+    "publishedAt": "2006-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex15/27.png",
+      "large": "https://images.pokemontcg.io/ex15/27_hires.png"
+    }
+  },
+  {
+    "id": "ex15-30",
+    "name": "Flaaffy δ",
+    "pokedexNumber": 180,
+    "pokedexNumbers": [
+      180
+    ],
+    "set": "Dragon Frontiers",
+    "setId": "ex15",
+    "series": "EX",
+    "number": "30",
+    "rarity": "Uncommon",
+    "publishedAt": "2006-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex15/30.png",
+      "large": "https://images.pokemontcg.io/ex15/30_hires.png"
+    }
+  },
+  {
+    "id": "ex15-44",
+    "name": "Chikorita δ",
+    "pokedexNumber": 152,
+    "pokedexNumbers": [
+      152
+    ],
+    "set": "Dragon Frontiers",
+    "setId": "ex15",
+    "series": "EX",
+    "number": "44",
+    "rarity": "Common",
+    "publishedAt": "2006-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex15/44.png",
+      "large": "https://images.pokemontcg.io/ex15/44_hires.png"
+    }
+  },
+  {
+    "id": "ex15-47",
+    "name": "Ekans δ",
+    "pokedexNumber": 23,
+    "pokedexNumbers": [
+      23
+    ],
+    "set": "Dragon Frontiers",
+    "setId": "ex15",
+    "series": "EX",
+    "number": "47",
+    "rarity": "Common",
+    "publishedAt": "2006-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/ex15/47.png",
+      "large": "https://images.pokemontcg.io/ex15/47_hires.png"
+    }
+  },
+  {
+    "id": "dp2-52",
+    "name": "Happiny",
+    "pokedexNumber": 440,
+    "pokedexNumbers": [
+      440
+    ],
+    "set": "Mysterious Treasures",
+    "setId": "dp2",
+    "series": "Diamond & Pearl",
+    "number": "52",
+    "rarity": "Uncommon",
+    "publishedAt": "2007-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp2/52.png",
+      "large": "https://images.pokemontcg.io/dp2/52_hires.png"
+    }
+  },
+  {
+    "id": "dp2-71",
+    "name": "Aron",
+    "pokedexNumber": 304,
+    "pokedexNumbers": [
+      304
+    ],
+    "set": "Mysterious Treasures",
+    "setId": "dp2",
+    "series": "Diamond & Pearl",
+    "number": "71",
+    "rarity": "Common",
+    "publishedAt": "2007-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp2/71.png",
+      "large": "https://images.pokemontcg.io/dp2/71_hires.png"
+    }
+  },
+  {
+    "id": "dp2-93",
+    "name": "Pichu",
+    "pokedexNumber": 172,
+    "pokedexNumbers": [
+      172
+    ],
+    "set": "Mysterious Treasures",
+    "setId": "dp2",
+    "series": "Diamond & Pearl",
+    "number": "93",
+    "rarity": "Common",
+    "publishedAt": "2007-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp2/93.png",
+      "large": "https://images.pokemontcg.io/dp2/93_hires.png"
+    }
+  },
+  {
+    "id": "dp2-99",
+    "name": "Slakoth",
+    "pokedexNumber": 287,
+    "pokedexNumbers": [
+      287
+    ],
+    "set": "Mysterious Treasures",
+    "setId": "dp2",
+    "series": "Diamond & Pearl",
+    "number": "99",
+    "rarity": "Common",
+    "publishedAt": "2007-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp2/99.png",
+      "large": "https://images.pokemontcg.io/dp2/99_hires.png"
+    }
+  },
+  {
+    "id": "dp2-105",
+    "name": "Teddiursa",
+    "pokedexNumber": 216,
+    "pokedexNumbers": [
+      216
+    ],
+    "set": "Mysterious Treasures",
+    "setId": "dp2",
+    "series": "Diamond & Pearl",
+    "number": "105",
+    "rarity": "Common",
+    "publishedAt": "2007-08-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp2/105.png",
+      "large": "https://images.pokemontcg.io/dp2/105_hires.png"
+    }
+  },
+  {
+    "id": "pop8-14",
+    "name": "Happiny",
+    "pokedexNumber": 440,
+    "pokedexNumbers": [
+      440
+    ],
+    "set": "POP Series 8",
+    "setId": "pop8",
+    "series": "POP",
+    "number": "14",
+    "rarity": "Common",
+    "publishedAt": "2008-09-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pop8/14.png",
+      "large": "https://images.pokemontcg.io/pop8/14_hires.png"
+    }
+  },
+  {
+    "id": "dp7-33",
+    "name": "Budew",
+    "pokedexNumber": 406,
+    "pokedexNumbers": [
+      406
+    ],
+    "set": "Stormfront",
+    "setId": "dp7",
+    "series": "Diamond & Pearl",
+    "number": "33",
+    "rarity": "Uncommon",
+    "publishedAt": "2008-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp7/33.png",
+      "large": "https://images.pokemontcg.io/dp7/33_hires.png"
+    }
+  },
+  {
+    "id": "dp7-54",
+    "name": "Bidoof",
+    "pokedexNumber": 399,
+    "pokedexNumbers": [
+      399
+    ],
+    "set": "Stormfront",
+    "setId": "dp7",
+    "series": "Diamond & Pearl",
+    "number": "54",
+    "rarity": "Common",
+    "publishedAt": "2008-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp7/54.png",
+      "large": "https://images.pokemontcg.io/dp7/54_hires.png"
+    }
+  },
+  {
+    "id": "dp7-63",
+    "name": "Larvitar",
+    "pokedexNumber": 246,
+    "pokedexNumbers": [
+      246
+    ],
+    "set": "Stormfront",
+    "setId": "dp7",
+    "series": "Diamond & Pearl",
+    "number": "63",
+    "rarity": "Common",
+    "publishedAt": "2008-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/dp7/63.png",
+      "large": "https://images.pokemontcg.io/dp7/63_hires.png"
+    }
+  },
+  {
+    "id": "pl1-80",
+    "name": "Lickitung",
+    "pokedexNumber": 108,
+    "pokedexNumbers": [
+      108
+    ],
+    "set": "Platinum",
+    "setId": "pl1",
+    "series": "Platinum",
+    "number": "80",
+    "rarity": "Common",
+    "publishedAt": "2009-02-11",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl1/80.png",
+      "large": "https://images.pokemontcg.io/pl1/80_hires.png"
+    }
+  },
+  {
+    "id": "pl1-82",
+    "name": "Mareep",
+    "pokedexNumber": 179,
+    "pokedexNumbers": [
+      179
+    ],
+    "set": "Platinum",
+    "setId": "pl1",
+    "series": "Platinum",
+    "number": "82",
+    "rarity": "Common",
+    "publishedAt": "2009-02-11",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl1/82.png",
+      "large": "https://images.pokemontcg.io/pl1/82_hires.png"
+    }
+  },
+  {
+    "id": "pl1-103",
+    "name": "Wurmple",
+    "pokedexNumber": 265,
+    "pokedexNumbers": [
+      265
+    ],
+    "set": "Platinum",
+    "setId": "pl1",
+    "series": "Platinum",
+    "number": "103",
+    "rarity": "Common",
+    "publishedAt": "2009-02-11",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl1/103.png",
+      "large": "https://images.pokemontcg.io/pl1/103_hires.png"
+    }
+  },
+  {
+    "id": "pl3-71",
+    "name": "Minun",
+    "pokedexNumber": 312,
+    "pokedexNumbers": [
+      312
+    ],
+    "set": "Supreme Victors",
+    "setId": "pl3",
+    "series": "Platinum",
+    "number": "71",
+    "rarity": "Uncommon",
+    "publishedAt": "2009-08-19",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl3/71.png",
+      "large": "https://images.pokemontcg.io/pl3/71_hires.png"
+    }
+  },
+  {
+    "id": "pl3-76",
+    "name": "Plusle",
+    "pokedexNumber": 311,
+    "pokedexNumbers": [
+      311
+    ],
+    "set": "Supreme Victors",
+    "setId": "pl3",
+    "series": "Platinum",
+    "number": "76",
+    "rarity": "Uncommon",
+    "publishedAt": "2009-08-19",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl3/76.png",
+      "large": "https://images.pokemontcg.io/pl3/76_hires.png"
+    }
+  },
+  {
+    "id": "pl3-127",
+    "name": "Shroomish",
+    "pokedexNumber": 285,
+    "pokedexNumbers": [
+      285
+    ],
+    "set": "Supreme Victors",
+    "setId": "pl3",
+    "series": "Platinum",
+    "number": "127",
+    "rarity": "Common",
+    "publishedAt": "2009-08-19",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl3/127.png",
+      "large": "https://images.pokemontcg.io/pl3/127_hires.png"
+    }
+  },
+  {
+    "id": "pl3-132",
+    "name": "Whismur",
+    "pokedexNumber": 293,
+    "pokedexNumbers": [
+      293
+    ],
+    "set": "Supreme Victors",
+    "setId": "pl3",
+    "series": "Platinum",
+    "number": "132",
+    "rarity": "Common",
+    "publishedAt": "2009-08-19",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl3/132.png",
+      "large": "https://images.pokemontcg.io/pl3/132_hires.png"
+    }
+  },
+  {
+    "id": "pl4-60",
+    "name": "Cherubi",
+    "pokedexNumber": 420,
+    "pokedexNumbers": [
+      420
+    ],
+    "set": "Arceus",
+    "setId": "pl4",
+    "series": "Platinum",
+    "number": "60",
+    "rarity": "Common",
+    "publishedAt": "2009-11-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl4/60.png",
+      "large": "https://images.pokemontcg.io/pl4/60_hires.png"
+    }
+  },
+  {
+    "id": "pl4-75",
+    "name": "Snorunt",
+    "pokedexNumber": 361,
+    "pokedexNumbers": [
+      361
+    ],
+    "set": "Arceus",
+    "setId": "pl4",
+    "series": "Platinum",
+    "number": "75",
+    "rarity": "Common",
+    "publishedAt": "2009-11-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/pl4/75.png",
+      "large": "https://images.pokemontcg.io/pl4/75_hires.png"
+    }
+  },
+  {
+    "id": "hgss1-13",
+    "name": "Wobbuffet",
+    "pokedexNumber": 202,
+    "pokedexNumbers": [
+      202
+    ],
+    "set": "HeartGold & SoulSilver",
+    "setId": "hgss1",
+    "series": "HeartGold & SoulSilver",
+    "number": "13",
+    "rarity": "Rare Holo",
+    "publishedAt": "2010-02-10",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss1/13.png",
+      "large": "https://images.pokemontcg.io/hgss1/13_hires.png"
+    }
+  },
+  {
+    "id": "hgss1-25",
+    "name": "Ledian",
+    "pokedexNumber": 166,
+    "pokedexNumbers": [
+      166
+    ],
+    "set": "HeartGold & SoulSilver",
+    "setId": "hgss1",
+    "series": "HeartGold & SoulSilver",
+    "number": "25",
+    "rarity": "Rare",
+    "publishedAt": "2010-02-10",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss1/25.png",
+      "large": "https://images.pokemontcg.io/hgss1/25_hires.png"
+    }
+  },
+  {
+    "id": "hgss1-31",
+    "name": "Sunflora",
+    "pokedexNumber": 192,
+    "pokedexNumbers": [
+      192
+    ],
+    "set": "HeartGold & SoulSilver",
+    "setId": "hgss1",
+    "series": "HeartGold & SoulSilver",
+    "number": "31",
+    "rarity": "Rare",
+    "publishedAt": "2010-02-10",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss1/31.png",
+      "large": "https://images.pokemontcg.io/hgss1/31_hires.png"
+    }
+  },
+  {
+    "id": "hgss1-71",
+    "name": "Ledyba",
+    "pokedexNumber": 165,
+    "pokedexNumbers": [
+      165
+    ],
+    "set": "HeartGold & SoulSilver",
+    "setId": "hgss1",
+    "series": "HeartGold & SoulSilver",
+    "number": "71",
+    "rarity": "Common",
+    "publishedAt": "2010-02-10",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss1/71.png",
+      "large": "https://images.pokemontcg.io/hgss1/71_hires.png"
+    }
+  },
+  {
+    "id": "hgss1-85",
+    "name": "Sunkern",
+    "pokedexNumber": 191,
+    "pokedexNumbers": [
+      191
+    ],
+    "set": "HeartGold & SoulSilver",
+    "setId": "hgss1",
+    "series": "HeartGold & SoulSilver",
+    "number": "85",
+    "rarity": "Common",
+    "publishedAt": "2010-02-10",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss1/85.png",
+      "large": "https://images.pokemontcg.io/hgss1/85_hires.png"
+    }
+  },
+  {
+    "id": "hgss3-6",
+    "name": "Magcargo",
+    "pokedexNumber": 219,
+    "pokedexNumbers": [
+      219
+    ],
+    "set": "HS—Undaunted",
+    "setId": "hgss3",
+    "series": "HeartGold & SoulSilver",
+    "number": "6",
+    "rarity": "Rare Holo",
+    "publishedAt": "2010-08-18",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss3/6.png",
+      "large": "https://images.pokemontcg.io/hgss3/6_hires.png"
+    }
+  },
+  {
+    "id": "hgss3-67",
+    "name": "Slugma",
+    "pokedexNumber": 218,
+    "pokedexNumbers": [
+      218
+    ],
+    "set": "HS—Undaunted",
+    "setId": "hgss3",
+    "series": "HeartGold & SoulSilver",
+    "number": "67",
+    "rarity": "Common",
+    "publishedAt": "2010-08-18",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss3/67.png",
+      "large": "https://images.pokemontcg.io/hgss3/67_hires.png"
+    }
+  },
+  {
+    "id": "hgss4-15",
+    "name": "Bronzong",
+    "pokedexNumber": 437,
+    "pokedexNumbers": [
+      437
+    ],
+    "set": "HS—Triumphant",
+    "setId": "hgss4",
+    "series": "HeartGold & SoulSilver",
+    "number": "15",
+    "rarity": "Rare",
+    "publishedAt": "2010-11-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss4/15.png",
+      "large": "https://images.pokemontcg.io/hgss4/15_hires.png"
+    }
+  },
+  {
+    "id": "hgss4-58",
+    "name": "Bronzor",
+    "pokedexNumber": 436,
+    "pokedexNumbers": [
+      436
+    ],
+    "set": "HS—Triumphant",
+    "setId": "hgss4",
+    "series": "HeartGold & SoulSilver",
+    "number": "58",
+    "rarity": "Common",
+    "publishedAt": "2010-11-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/hgss4/58.png",
+      "large": "https://images.pokemontcg.io/hgss4/58_hires.png"
+    }
+  },
+  {
+    "id": "bw11-9",
+    "name": "Sewaddle",
+    "pokedexNumber": 540,
+    "pokedexNumbers": [
+      540
+    ],
+    "set": "Legendary Treasures",
+    "setId": "bw11",
+    "series": "Black & White",
+    "number": "9",
+    "rarity": "Common",
+    "publishedAt": "2013-11-06",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/bw11/9.png",
+      "large": "https://images.pokemontcg.io/bw11/9_hires.png"
+    }
+  },
+  {
+    "id": "bw11-83",
+    "name": "Stunfisk",
+    "pokedexNumber": 618,
+    "pokedexNumbers": [
+      618
+    ],
+    "set": "Legendary Treasures",
+    "setId": "bw11",
+    "series": "Black & White",
+    "number": "83",
+    "rarity": "Uncommon",
+    "publishedAt": "2013-11-06",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/bw11/83.png",
+      "large": "https://images.pokemontcg.io/bw11/83_hires.png"
+    }
+  },
+  {
+    "id": "xy5-87",
+    "name": "Hippopotas",
+    "pokedexNumber": 449,
+    "pokedexNumbers": [
+      449
+    ],
+    "set": "Primal Clash",
+    "setId": "xy5",
+    "series": "XY",
+    "number": "87",
+    "rarity": "Common",
+    "publishedAt": "2015-02-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy5/87.png",
+      "large": "https://images.pokemontcg.io/xy5/87_hires.png"
+    }
+  },
+  {
+    "id": "xy5-113",
+    "name": "Skitty",
+    "pokedexNumber": 300,
+    "pokedexNumbers": [
+      300
+    ],
+    "set": "Primal Clash",
+    "setId": "xy5",
+    "series": "XY",
+    "number": "113",
+    "rarity": "Common",
+    "publishedAt": "2015-02-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy5/113.png",
+      "large": "https://images.pokemontcg.io/xy5/113_hires.png"
+    }
+  },
+  {
+    "id": "tk8o-1",
+    "name": "Skitty",
+    "pokedexNumber": 300,
+    "pokedexNumbers": [
+      300
+    ],
+    "set": "XY Trainer Kit—Latios",
+    "setId": "tk8o",
+    "series": "XY",
+    "number": "1",
+    "rarity": "No Rarity",
+    "publishedAt": "2015-04-29",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://pkmncards.com/wp-content/uploads/en_US-TK8A-001-skitty.jpg",
+      "large": "https://pkmncards.com/wp-content/uploads/en_US-TK8A-001-skitty.jpg"
+    }
+  },
+  {
+    "id": "tk8o-27",
+    "name": "Skitty",
+    "pokedexNumber": 300,
+    "pokedexNumbers": [
+      300
+    ],
+    "set": "XY Trainer Kit—Latios",
+    "setId": "tk8o",
+    "series": "XY",
+    "number": "27",
+    "rarity": "No Rarity",
+    "publishedAt": "2015-04-29",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://pkmncards.com/wp-content/uploads/en_US-TK8A-027-skitty.jpg",
+      "large": "https://pkmncards.com/wp-content/uploads/en_US-TK8A-027-skitty.jpg"
+    }
+  },
+  {
+    "id": "xy6-68",
+    "name": "Dunsparce",
+    "pokedexNumber": 206,
+    "pokedexNumbers": [
+      206
+    ],
+    "set": "Roaring Skies",
+    "setId": "xy6",
+    "series": "XY",
+    "number": "68",
+    "rarity": "Common",
+    "publishedAt": "2015-05-06",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy6/68.png",
+      "large": "https://images.pokemontcg.io/xy6/68_hires.png"
+    }
+  },
+  {
+    "id": "xy7-47",
+    "name": "Beldum",
+    "pokedexNumber": 374,
+    "pokedexNumbers": [
+      374
+    ],
+    "set": "Ancient Origins",
+    "setId": "xy7",
+    "series": "XY",
+    "number": "47",
+    "rarity": "Common",
+    "publishedAt": "2015-08-12",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy7/47.png",
+      "large": "https://images.pokemontcg.io/xy7/47_hires.png"
+    }
+  },
+  {
+    "id": "xy8-4",
+    "name": "Cacnea",
+    "pokedexNumber": 331,
+    "pokedexNumbers": [
+      331
+    ],
+    "set": "BREAKthrough",
+    "setId": "xy8",
+    "series": "XY",
+    "number": "4",
+    "rarity": "Common",
+    "publishedAt": "2015-11-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy8/4.png",
+      "large": "https://images.pokemontcg.io/xy8/4_hires.png"
+    }
+  },
+  {
+    "id": "xy8-98",
+    "name": "Snubbull",
+    "pokedexNumber": 209,
+    "pokedexNumbers": [
+      209
+    ],
+    "set": "BREAKthrough",
+    "setId": "xy8",
+    "series": "XY",
+    "number": "98",
+    "rarity": "Common",
+    "publishedAt": "2015-11-04",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy8/98.png",
+      "large": "https://images.pokemontcg.io/xy8/98_hires.png"
+    }
+  },
+  {
+    "id": "mcd15-12",
+    "name": "Skitty",
+    "pokedexNumber": 300,
+    "pokedexNumbers": [
+      300
+    ],
+    "set": "McDonald's Collection 2015",
+    "setId": "mcd15",
+    "series": "Other",
+    "number": "12",
+    "rarity": null,
+    "publishedAt": "2015-11-27",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/mcd15/12.png",
+      "large": "https://images.pokemontcg.io/mcd15/12_hires.png"
+    }
+  },
+  {
+    "id": "xy9-72",
+    "name": "Nuzleaf",
+    "pokedexNumber": 274,
+    "pokedexNumbers": [
+      274
+    ],
+    "set": "BREAKpoint",
+    "setId": "xy9",
+    "series": "XY",
+    "number": "72",
+    "rarity": "Uncommon",
+    "publishedAt": "2016-02-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy9/72.png",
+      "large": "https://images.pokemontcg.io/xy9/72_hires.png"
+    }
+  },
+  {
+    "id": "g1-RC19",
+    "name": "Swirlix",
+    "pokedexNumber": 684,
+    "pokedexNumbers": [
+      684
+    ],
+    "set": "Generations",
+    "setId": "g1",
+    "series": "XY",
+    "number": "RC19",
+    "rarity": "Uncommon",
+    "publishedAt": "2016-02-22",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/g1/RC19.png",
+      "large": "https://images.pokemontcg.io/g1/RC19_hires.png"
+    }
+  },
+  {
+    "id": "xy10-49",
+    "name": "Carbink",
+    "pokedexNumber": 703,
+    "pokedexNumbers": [
+      703
+    ],
+    "set": "Fates Collide",
+    "setId": "xy10",
+    "series": "XY",
+    "number": "49",
+    "rarity": "Rare",
+    "publishedAt": "2016-05-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy10/49.png",
+      "large": "https://images.pokemontcg.io/xy10/49_hires.png"
+    }
+  },
+  {
+    "id": "xy11-12",
+    "name": "Foongus",
+    "pokedexNumber": 590,
+    "pokedexNumbers": [
+      590
+    ],
+    "set": "Steam Siege",
+    "setId": "xy11",
+    "series": "XY",
+    "number": "12",
+    "rarity": "Common",
+    "publishedAt": "2016-08-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/xy11/12.png",
+      "large": "https://images.pokemontcg.io/xy11/12_hires.png"
+    }
+  },
+  {
+    "id": "smp-SM229",
+    "name": "Venusaur & Snivy-GX",
+    "pokedexNumber": 3,
+    "pokedexNumbers": [
+      3,
+      495
+    ],
+    "set": "SM Black Star Promos",
+    "setId": "smp",
+    "series": "Sun & Moon",
+    "number": "SM229",
+    "rarity": "Promo",
+    "publishedAt": "2017-02-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/smp/SM229.png",
+      "large": "https://images.pokemontcg.io/smp/SM229_hires.png"
+    }
+  },
+  {
+    "id": "sm1-2",
+    "name": "Metapod",
+    "pokedexNumber": 11,
+    "pokedexNumbers": [
+      11
+    ],
+    "set": "Sun & Moon",
+    "setId": "sm1",
+    "series": "Sun & Moon",
+    "number": "2",
+    "rarity": "Uncommon",
+    "publishedAt": "2017-02-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm1/2.png",
+      "large": "https://images.pokemontcg.io/sm1/2_hires.png"
+    }
+  },
+  {
+    "id": "sm2-50",
+    "name": "Trubbish",
+    "pokedexNumber": 568,
+    "pokedexNumbers": [
+      568
+    ],
+    "set": "Guardians Rising",
+    "setId": "sm2",
+    "series": "Sun & Moon",
+    "number": "50",
+    "rarity": "Common",
+    "publishedAt": "2017-05-05",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm2/50.png",
+      "large": "https://images.pokemontcg.io/sm2/50_hires.png"
+    }
+  },
+  {
+    "id": "sm2-52",
+    "name": "Gothita",
+    "pokedexNumber": 574,
+    "pokedexNumbers": [
+      574
+    ],
+    "set": "Guardians Rising",
+    "setId": "sm2",
+    "series": "Sun & Moon",
+    "number": "52",
+    "rarity": "Common",
+    "publishedAt": "2017-05-05",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm2/52.png",
+      "large": "https://images.pokemontcg.io/sm2/52_hires.png"
+    }
+  },
+  {
+    "id": "sm4-16",
+    "name": "Starmie",
+    "pokedexNumber": 121,
+    "pokedexNumbers": [
+      121
+    ],
+    "set": "Crimson Invasion",
+    "setId": "sm4",
+    "series": "Sun & Moon",
+    "number": "16",
+    "rarity": "Rare",
+    "publishedAt": "2017-11-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm4/16.png",
+      "large": "https://images.pokemontcg.io/sm4/16_hires.png"
+    }
+  },
+  {
+    "id": "sm4-51",
+    "name": "Primeape",
+    "pokedexNumber": 57,
+    "pokedexNumbers": [
+      57
+    ],
+    "set": "Crimson Invasion",
+    "setId": "sm4",
+    "series": "Sun & Moon",
+    "number": "51",
+    "rarity": "Rare",
+    "publishedAt": "2017-11-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm4/51.png",
+      "large": "https://images.pokemontcg.io/sm4/51_hires.png"
+    }
+  },
+  {
+    "id": "sm6-1",
+    "name": "Exeggcute",
+    "pokedexNumber": 102,
+    "pokedexNumbers": [
+      102
+    ],
+    "set": "Forbidden Light",
+    "setId": "sm6",
+    "series": "Sun & Moon",
+    "number": "1",
+    "rarity": "Common",
+    "publishedAt": "2018-05-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm6/1.png",
+      "large": "https://images.pokemontcg.io/sm6/1_hires.png"
+    }
+  },
+  {
+    "id": "sm6-18",
+    "name": "Litleo",
+    "pokedexNumber": 667,
+    "pokedexNumbers": [
+      667
+    ],
+    "set": "Forbidden Light",
+    "setId": "sm6",
+    "series": "Sun & Moon",
+    "number": "18",
+    "rarity": "Common",
+    "publishedAt": "2018-05-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm6/18.png",
+      "large": "https://images.pokemontcg.io/sm6/18_hires.png"
+    }
+  },
+  {
+    "id": "sm6-66",
+    "name": "Binacle",
+    "pokedexNumber": 688,
+    "pokedexNumbers": [
+      688
+    ],
+    "set": "Forbidden Light",
+    "setId": "sm6",
+    "series": "Sun & Moon",
+    "number": "66",
+    "rarity": "Common",
+    "publishedAt": "2018-05-04",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm6/66.png",
+      "large": "https://images.pokemontcg.io/sm6/66_hires.png"
+    }
+  },
+  {
+    "id": "sm7-57",
+    "name": "Gulpin",
+    "pokedexNumber": 316,
+    "pokedexNumbers": [
+      316
+    ],
+    "set": "Celestial Storm",
+    "setId": "sm7",
+    "series": "Sun & Moon",
+    "number": "57",
+    "rarity": "Common",
+    "publishedAt": "2018-08-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm7/57.png",
+      "large": "https://images.pokemontcg.io/sm7/57_hires.png"
+    }
+  },
+  {
+    "id": "sm7-58",
+    "name": "Swalot",
+    "pokedexNumber": 317,
+    "pokedexNumbers": [
+      317
+    ],
+    "set": "Celestial Storm",
+    "setId": "sm7",
+    "series": "Sun & Moon",
+    "number": "58",
+    "rarity": "Uncommon",
+    "publishedAt": "2018-08-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm7/58.png",
+      "large": "https://images.pokemontcg.io/sm7/58_hires.png"
+    }
+  },
+  {
+    "id": "sm75-43",
+    "name": "Shelgon",
+    "pokedexNumber": 372,
+    "pokedexNumbers": [
+      372
+    ],
+    "set": "Dragon Majesty",
+    "setId": "sm75",
+    "series": "Sun & Moon",
+    "number": "43",
+    "rarity": "Uncommon",
+    "publishedAt": "2018-09-07",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm75/43.png",
+      "large": "https://images.pokemontcg.io/sm75/43_hires.png"
+    }
+  },
+  {
+    "id": "sm8-80",
+    "name": "Pachirisu",
+    "pokedexNumber": 417,
+    "pokedexNumbers": [
+      417
+    ],
+    "set": "Lost Thunder",
+    "setId": "sm8",
+    "series": "Sun & Moon",
+    "number": "80",
+    "rarity": "Common",
+    "publishedAt": "2018-11-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm8/80.png",
+      "large": "https://images.pokemontcg.io/sm8/80_hires.png"
+    }
+  },
+  {
+    "id": "sm8-116",
+    "name": "Pupitar",
+    "pokedexNumber": 247,
+    "pokedexNumbers": [
+      247
+    ],
+    "set": "Lost Thunder",
+    "setId": "sm8",
+    "series": "Sun & Moon",
+    "number": "116",
+    "rarity": "Uncommon",
+    "publishedAt": "2018-11-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm8/116.png",
+      "large": "https://images.pokemontcg.io/sm8/116_hires.png"
+    }
+  },
+  {
+    "id": "sm8-123",
+    "name": "Alolan Dugtrio",
+    "pokedexNumber": 51,
+    "pokedexNumbers": [
+      51
+    ],
+    "set": "Lost Thunder",
+    "setId": "sm8",
+    "series": "Sun & Moon",
+    "number": "123",
+    "rarity": "Uncommon",
+    "publishedAt": "2018-11-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm8/123.png",
+      "large": "https://images.pokemontcg.io/sm8/123_hires.png"
+    }
+  },
+  {
+    "id": "sm8-139",
+    "name": "Ralts",
+    "pokedexNumber": 280,
+    "pokedexNumbers": [
+      280
+    ],
+    "set": "Lost Thunder",
+    "setId": "sm8",
+    "series": "Sun & Moon",
+    "number": "139",
+    "rarity": "Common",
+    "publishedAt": "2018-11-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm8/139.png",
+      "large": "https://images.pokemontcg.io/sm8/139_hires.png"
+    }
+  },
+  {
+    "id": "sm9-4",
+    "name": "Kakuna",
+    "pokedexNumber": 14,
+    "pokedexNumbers": [
+      14
+    ],
+    "set": "Team Up",
+    "setId": "sm9",
+    "series": "Sun & Moon",
+    "number": "4",
+    "rarity": "Uncommon",
+    "publishedAt": "2019-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm9/4.png",
+      "large": "https://images.pokemontcg.io/sm9/4_hires.png"
+    }
+  },
+  {
+    "id": "sm9-35",
+    "name": "Alolan Geodude",
+    "pokedexNumber": 74,
+    "pokedexNumbers": [
+      74
+    ],
+    "set": "Team Up",
+    "setId": "sm9",
+    "series": "Sun & Moon",
+    "number": "35",
+    "rarity": "Common",
+    "publishedAt": "2019-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm9/35.png",
+      "large": "https://images.pokemontcg.io/sm9/35_hires.png"
+    }
+  },
+  {
+    "id": "sm9-47",
+    "name": "Joltik",
+    "pokedexNumber": 595,
+    "pokedexNumbers": [
+      595
+    ],
+    "set": "Team Up",
+    "setId": "sm9",
+    "series": "Sun & Moon",
+    "number": "47",
+    "rarity": "Common",
+    "publishedAt": "2019-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm9/47.png",
+      "large": "https://images.pokemontcg.io/sm9/47_hires.png"
+    }
+  },
+  {
+    "id": "sm9-81",
+    "name": "Pancham",
+    "pokedexNumber": 674,
+    "pokedexNumbers": [
+      674
+    ],
+    "set": "Team Up",
+    "setId": "sm9",
+    "series": "Sun & Moon",
+    "number": "81",
+    "rarity": "Common",
+    "publishedAt": "2019-02-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm9/81.png",
+      "large": "https://images.pokemontcg.io/sm9/81_hires.png"
+    }
+  },
+  {
+    "id": "sm10-10",
+    "name": "Venonat",
+    "pokedexNumber": 48,
+    "pokedexNumbers": [
+      48
+    ],
+    "set": "Unbroken Bonds",
+    "setId": "sm10",
+    "series": "Sun & Moon",
+    "number": "10",
+    "rarity": "Common",
+    "publishedAt": "2019-05-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm10/10.png",
+      "large": "https://images.pokemontcg.io/sm10/10_hires.png"
+    }
+  },
+  {
+    "id": "sm10-18",
+    "name": "Grubbin",
+    "pokedexNumber": 736,
+    "pokedexNumbers": [
+      736
+    ],
+    "set": "Unbroken Bonds",
+    "setId": "sm10",
+    "series": "Sun & Moon",
+    "number": "18",
+    "rarity": "Common",
+    "publishedAt": "2019-05-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm10/18.png",
+      "large": "https://images.pokemontcg.io/sm10/18_hires.png"
+    }
+  },
+  {
+    "id": "sm10-23",
+    "name": "Darumaka",
+    "pokedexNumber": 554,
+    "pokedexNumbers": [
+      554
+    ],
+    "set": "Unbroken Bonds",
+    "setId": "sm10",
+    "series": "Sun & Moon",
+    "number": "23",
+    "rarity": "Common",
+    "publishedAt": "2019-05-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm10/23.png",
+      "large": "https://images.pokemontcg.io/sm10/23_hires.png"
+    }
+  },
+  {
+    "id": "sm10-113",
+    "name": "Sandile",
+    "pokedexNumber": 551,
+    "pokedexNumbers": [
+      551
+    ],
+    "set": "Unbroken Bonds",
+    "setId": "sm10",
+    "series": "Sun & Moon",
+    "number": "113",
+    "rarity": "Common",
+    "publishedAt": "2019-05-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm10/113.png",
+      "large": "https://images.pokemontcg.io/sm10/113_hires.png"
+    }
+  },
+  {
+    "id": "sm11-15",
+    "name": "Fomantis",
+    "pokedexNumber": 753,
+    "pokedexNumbers": [
+      753
+    ],
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "series": "Sun & Moon",
+    "number": "15",
+    "rarity": "Common",
+    "publishedAt": "2019-08-02",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm11/15.png",
+      "large": "https://images.pokemontcg.io/sm11/15_hires.png"
+    }
+  },
+  {
+    "id": "sm11-111",
+    "name": "Relicanth",
+    "pokedexNumber": 369,
+    "pokedexNumbers": [
+      369
+    ],
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "series": "Sun & Moon",
+    "number": "111",
+    "rarity": "Uncommon",
+    "publishedAt": "2019-08-02",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm11/111.png",
+      "large": "https://images.pokemontcg.io/sm11/111_hires.png"
+    }
+  },
+  {
+    "id": "sm12-17",
+    "name": "Rowlet",
+    "pokedexNumber": 722,
+    "pokedexNumbers": [
+      722
+    ],
+    "set": "Cosmic Eclipse",
+    "setId": "sm12",
+    "series": "Sun & Moon",
+    "number": "17",
+    "rarity": "Common",
+    "publishedAt": "2019-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm12/17.png",
+      "large": "https://images.pokemontcg.io/sm12/17_hires.png"
+    }
+  },
+  {
+    "id": "sm12-97",
+    "name": "Mimikyu",
+    "pokedexNumber": 778,
+    "pokedexNumbers": [
+      778
+    ],
+    "set": "Cosmic Eclipse",
+    "setId": "sm12",
+    "series": "Sun & Moon",
+    "number": "97",
+    "rarity": "Rare",
+    "publishedAt": "2019-11-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sm12/97.png",
+      "large": "https://images.pokemontcg.io/sm12/97_hires.png"
+    }
+  },
+  {
+    "id": "swsh1-130",
+    "name": "Ferroseed",
+    "pokedexNumber": 597,
+    "pokedexNumbers": [
+      597
+    ],
+    "set": "Sword & Shield",
+    "setId": "swsh1",
+    "series": "Sword & Shield",
+    "number": "130",
+    "rarity": "Common",
+    "publishedAt": "2020-02-07",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh1/130.png",
+      "large": "https://images.pokemontcg.io/swsh1/130_hires.png"
+    }
+  },
+  {
+    "id": "swsh2-81",
+    "name": "Sandygast",
+    "pokedexNumber": 769,
+    "pokedexNumbers": [
+      769
+    ],
+    "set": "Rebel Clash",
+    "setId": "swsh2",
+    "series": "Sword & Shield",
+    "number": "81",
+    "rarity": "Common",
+    "publishedAt": "2020-05-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh2/81.png",
+      "large": "https://images.pokemontcg.io/swsh2/81_hires.png"
+    }
+  },
+  {
+    "id": "swsh2-146",
+    "name": "Bunnelby",
+    "pokedexNumber": 659,
+    "pokedexNumbers": [
+      659
+    ],
+    "set": "Rebel Clash",
+    "setId": "swsh2",
+    "series": "Sword & Shield",
+    "number": "146",
+    "rarity": "Common",
+    "publishedAt": "2020-05-01",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh2/146.png",
+      "large": "https://images.pokemontcg.io/swsh2/146_hires.png"
+    }
+  },
+  {
+    "id": "swsh3-14",
+    "name": "Bounsweet",
+    "pokedexNumber": 761,
+    "pokedexNumbers": [
+      761
+    ],
+    "set": "Darkness Ablaze",
+    "setId": "swsh3",
+    "series": "Sword & Shield",
+    "number": "14",
+    "rarity": "Common",
+    "publishedAt": "2020-08-14",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh3/14.png",
+      "large": "https://images.pokemontcg.io/swsh3/14_hires.png"
+    }
+  },
+  {
+    "id": "swsh3-22",
+    "name": "Torchic",
+    "pokedexNumber": 255,
+    "pokedexNumbers": [
+      255
+    ],
+    "set": "Darkness Ablaze",
+    "setId": "swsh3",
+    "series": "Sword & Shield",
+    "number": "22",
+    "rarity": "Common",
+    "publishedAt": "2020-08-14",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh3/22.png",
+      "large": "https://images.pokemontcg.io/swsh3/22_hires.png"
+    }
+  },
+  {
+    "id": "swsh35-2",
+    "name": "Weedle",
+    "pokedexNumber": 13,
+    "pokedexNumbers": [
+      13
+    ],
+    "set": "Champion's Path",
+    "setId": "swsh35",
+    "series": "Sword & Shield",
+    "number": "2",
+    "rarity": "Common",
+    "publishedAt": "2020-09-25",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh35/2.png",
+      "large": "https://images.pokemontcg.io/swsh35/2_hires.png"
+    }
+  },
+  {
+    "id": "swsh4-77",
+    "name": "Dedenne",
+    "pokedexNumber": 702,
+    "pokedexNumbers": [
+      702
+    ],
+    "set": "Vivid Voltage",
+    "setId": "swsh4",
+    "series": "Sword & Shield",
+    "number": "77",
+    "rarity": "Common",
+    "publishedAt": "2020-11-13",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh4/77.png",
+      "large": "https://images.pokemontcg.io/swsh4/77_hires.png"
+    }
+  },
+  {
+    "id": "swsh4-91",
+    "name": "Drilbur",
+    "pokedexNumber": 529,
+    "pokedexNumbers": [
+      529
+    ],
+    "set": "Vivid Voltage",
+    "setId": "swsh4",
+    "series": "Sword & Shield",
+    "number": "91",
+    "rarity": "Common",
+    "publishedAt": "2020-11-13",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh4/91.png",
+      "large": "https://images.pokemontcg.io/swsh4/91_hires.png"
+    }
+  },
+  {
+    "id": "swsh4-133",
+    "name": "Taillow",
+    "pokedexNumber": 276,
+    "pokedexNumbers": [
+      276
+    ],
+    "set": "Vivid Voltage",
+    "setId": "swsh4",
+    "series": "Sword & Shield",
+    "number": "133",
+    "rarity": "Common",
+    "publishedAt": "2020-11-13",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh4/133.png",
+      "large": "https://images.pokemontcg.io/swsh4/133_hires.png"
+    }
+  },
+  {
+    "id": "swsh5-27",
+    "name": "Salandit",
+    "pokedexNumber": 757,
+    "pokedexNumbers": [
+      757
+    ],
+    "set": "Battle Styles",
+    "setId": "swsh5",
+    "series": "Sword & Shield",
+    "number": "27",
+    "rarity": "Common",
+    "publishedAt": "2021-03-19",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh5/27.png",
+      "large": "https://images.pokemontcg.io/swsh5/27_hires.png"
+    }
+  },
+  {
+    "id": "swsh5-29",
+    "name": "Sizzlipede",
+    "pokedexNumber": 850,
+    "pokedexNumbers": [
+      850
+    ],
+    "set": "Battle Styles",
+    "setId": "swsh5",
+    "series": "Sword & Shield",
+    "number": "29",
+    "rarity": "Common",
+    "publishedAt": "2021-03-19",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh5/29.png",
+      "large": "https://images.pokemontcg.io/swsh5/29_hires.png"
+    }
+  },
+  {
+    "id": "swsh6-22",
+    "name": "Castform Sunny Form",
+    "pokedexNumber": 351,
+    "pokedexNumbers": [
+      351
+    ],
+    "set": "Chilling Reign",
+    "setId": "swsh6",
+    "series": "Sword & Shield",
+    "number": "22",
+    "rarity": "Common",
+    "publishedAt": "2021-06-18",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh6/22.png",
+      "large": "https://images.pokemontcg.io/swsh6/22_hires.png"
+    }
+  },
+  {
+    "id": "swsh6-91",
+    "name": "Clobbopus",
+    "pokedexNumber": 852,
+    "pokedexNumbers": [
+      852
+    ],
+    "set": "Chilling Reign",
+    "setId": "swsh6",
+    "series": "Sword & Shield",
+    "number": "91",
+    "rarity": "Common",
+    "publishedAt": "2021-06-18",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh6/91.png",
+      "large": "https://images.pokemontcg.io/swsh6/91_hires.png"
+    }
+  },
+  {
+    "id": "swsh7-68",
+    "name": "Woobat",
+    "pokedexNumber": 527,
+    "pokedexNumbers": [
+      527
+    ],
+    "set": "Evolving Skies",
+    "setId": "swsh7",
+    "series": "Sword & Shield",
+    "number": "68",
+    "rarity": "Common",
+    "publishedAt": "2021-08-27",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh7/68.png",
+      "large": "https://images.pokemontcg.io/swsh7/68_hires.png"
+    }
+  },
+  {
+    "id": "swsh7-76",
+    "name": "Pumpkaboo",
+    "pokedexNumber": 710,
+    "pokedexNumbers": [
+      710
+    ],
+    "set": "Evolving Skies",
+    "setId": "swsh7",
+    "series": "Sword & Shield",
+    "number": "76",
+    "rarity": "Common",
+    "publishedAt": "2021-08-27",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh7/76.png",
+      "large": "https://images.pokemontcg.io/swsh7/76_hires.png"
+    }
+  },
+  {
+    "id": "swsh8-84",
+    "name": "Snom",
+    "pokedexNumber": 872,
+    "pokedexNumbers": [
+      872
+    ],
+    "set": "Fusion Strike",
+    "setId": "swsh8",
+    "series": "Sword & Shield",
+    "number": "84",
+    "rarity": "Common",
+    "publishedAt": "2021-11-12",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh8/84.png",
+      "large": "https://images.pokemontcg.io/swsh8/84_hires.png"
+    }
+  },
+  {
+    "id": "swsh8-95",
+    "name": "Tynamo",
+    "pokedexNumber": 602,
+    "pokedexNumbers": [
+      602
+    ],
+    "set": "Fusion Strike",
+    "setId": "swsh8",
+    "series": "Sword & Shield",
+    "number": "95",
+    "rarity": "Common",
+    "publishedAt": "2021-11-12",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh8/95.png",
+      "large": "https://images.pokemontcg.io/swsh8/95_hires.png"
+    }
+  },
+  {
+    "id": "swsh8-131",
+    "name": "Sandshrew",
+    "pokedexNumber": 27,
+    "pokedexNumbers": [
+      27
+    ],
+    "set": "Fusion Strike",
+    "setId": "swsh8",
+    "series": "Sword & Shield",
+    "number": "131",
+    "rarity": "Common",
+    "publishedAt": "2021-11-12",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh8/131.png",
+      "large": "https://images.pokemontcg.io/swsh8/131_hires.png"
+    }
+  },
+  {
+    "id": "swsh9-10",
+    "name": "Wormadam",
+    "pokedexNumber": 413,
+    "pokedexNumbers": [
+      413
+    ],
+    "set": "Brilliant Stars",
+    "setId": "swsh9",
+    "series": "Sword & Shield",
+    "number": "10",
+    "rarity": "Rare",
+    "publishedAt": "2022-02-25",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh9/10.png",
+      "large": "https://images.pokemontcg.io/swsh9/10_hires.png"
+    }
+  },
+  {
+    "id": "swsh9-30",
+    "name": "Staryu",
+    "pokedexNumber": 120,
+    "pokedexNumbers": [
+      120
+    ],
+    "set": "Brilliant Stars",
+    "setId": "swsh9",
+    "series": "Sword & Shield",
+    "number": "30",
+    "rarity": "Common",
+    "publishedAt": "2022-02-25",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh9/30.png",
+      "large": "https://images.pokemontcg.io/swsh9/30_hires.png"
+    }
+  },
+  {
+    "id": "swsh10-109",
+    "name": "Shieldon",
+    "pokedexNumber": 410,
+    "pokedexNumbers": [
+      410
+    ],
+    "set": "Astral Radiance",
+    "setId": "swsh10",
+    "series": "Sword & Shield",
+    "number": "109",
+    "rarity": "Uncommon",
+    "publishedAt": "2022-05-27",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh10/109.png",
+      "large": "https://images.pokemontcg.io/swsh10/109_hires.png"
+    }
+  },
+  {
+    "id": "pgo-6",
+    "name": "Spinarak",
+    "pokedexNumber": 167,
+    "pokedexNumbers": [
+      167
+    ],
+    "set": "Pokémon GO",
+    "setId": "pgo",
+    "series": "Sword & Shield",
+    "number": "6",
+    "rarity": "Common",
+    "publishedAt": "2022-07-01",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/pgo/6.png",
+      "large": "https://images.pokemontcg.io/pgo/6_hires.png"
+    }
+  },
+  {
+    "id": "swsh11-11",
+    "name": "Seedot",
+    "pokedexNumber": 273,
+    "pokedexNumbers": [
+      273
+    ],
+    "set": "Lost Origin",
+    "setId": "swsh11",
+    "series": "Sword & Shield",
+    "number": "11",
+    "rarity": "Common",
+    "publishedAt": "2022-09-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh11/11.png",
+      "large": "https://images.pokemontcg.io/swsh11/11_hires.png"
+    }
+  },
+  {
+    "id": "swsh11-24",
+    "name": "Litwick",
+    "pokedexNumber": 607,
+    "pokedexNumbers": [
+      607
+    ],
+    "set": "Lost Origin",
+    "setId": "swsh11",
+    "series": "Sword & Shield",
+    "number": "24",
+    "rarity": "Common",
+    "publishedAt": "2022-09-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh11/24.png",
+      "large": "https://images.pokemontcg.io/swsh11/24_hires.png"
+    }
+  },
+  {
+    "id": "swsh11-46",
+    "name": "Ducklett",
+    "pokedexNumber": 580,
+    "pokedexNumbers": [
+      580
+    ],
+    "set": "Lost Origin",
+    "setId": "swsh11",
+    "series": "Sword & Shield",
+    "number": "46",
+    "rarity": "Common",
+    "publishedAt": "2022-09-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh11/46.png",
+      "large": "https://images.pokemontcg.io/swsh11/46_hires.png"
+    }
+  },
+  {
+    "id": "swsh11-86",
+    "name": "Machop",
+    "pokedexNumber": 66,
+    "pokedexNumbers": [
+      66
+    ],
+    "set": "Lost Origin",
+    "setId": "swsh11",
+    "series": "Sword & Shield",
+    "number": "86",
+    "rarity": "Common",
+    "publishedAt": "2022-09-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh11/86.png",
+      "large": "https://images.pokemontcg.io/swsh11/86_hires.png"
+    }
+  },
+  {
+    "id": "swsh11-114",
+    "name": "Murkrow",
+    "pokedexNumber": 198,
+    "pokedexNumbers": [
+      198
+    ],
+    "set": "Lost Origin",
+    "setId": "swsh11",
+    "series": "Sword & Shield",
+    "number": "114",
+    "rarity": "Common",
+    "publishedAt": "2022-09-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh11/114.png",
+      "large": "https://images.pokemontcg.io/swsh11/114_hires.png"
+    }
+  },
+  {
+    "id": "swsh12-93",
+    "name": "Baltoy",
+    "pokedexNumber": 343,
+    "pokedexNumbers": [
+      343
+    ],
+    "set": "Silver Tempest",
+    "setId": "swsh12",
+    "series": "Sword & Shield",
+    "number": "93",
+    "rarity": "Common",
+    "publishedAt": "2022-11-11",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh12/93.png",
+      "large": "https://images.pokemontcg.io/swsh12/93_hires.png"
+    }
+  },
+  {
+    "id": "swsh12pt5-92",
+    "name": "Pawniard",
+    "pokedexNumber": 624,
+    "pokedexNumbers": [
+      624
+    ],
+    "set": "Crown Zenith",
+    "setId": "swsh12pt5",
+    "series": "Sword & Shield",
+    "number": "92",
+    "rarity": "Common",
+    "publishedAt": "2023-01-20",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh12pt5/92.png",
+      "large": "https://images.pokemontcg.io/swsh12pt5/92_hires.png"
+    }
+  },
+  {
+    "id": "swsh12pt5gg-GG49",
+    "name": "Drapion V",
+    "pokedexNumber": 452,
+    "pokedexNumbers": [
+      452
+    ],
+    "set": "Crown Zenith Galarian Gallery",
+    "setId": "swsh12pt5gg",
+    "series": "Sword & Shield",
+    "number": "GG49",
+    "rarity": "Rare Holo V",
+    "publishedAt": "2023-01-20",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/swsh12pt5gg/GG49.png",
+      "large": "https://images.pokemontcg.io/swsh12pt5gg/GG49_hires.png"
+    }
+  },
+  {
+    "id": "sv1-121",
+    "name": "Stonjourner",
+    "pokedexNumber": 874,
+    "pokedexNumbers": [
+      874
+    ],
+    "set": "Scarlet & Violet",
+    "setId": "sv1",
+    "series": "Scarlet & Violet",
+    "number": "121",
+    "rarity": "Uncommon",
+    "publishedAt": "2023-03-31",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv1/121.png",
+      "large": "https://images.pokemontcg.io/sv1/121_hires.png"
+    }
+  },
+  {
+    "id": "sv1-148",
+    "name": "Starly",
+    "pokedexNumber": 396,
+    "pokedexNumbers": [
+      396
+    ],
+    "set": "Scarlet & Violet",
+    "setId": "sv1",
+    "series": "Scarlet & Violet",
+    "number": "148",
+    "rarity": "Common",
+    "publishedAt": "2023-03-31",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv1/148.png",
+      "large": "https://images.pokemontcg.io/sv1/148_hires.png"
+    }
+  },
+  {
+    "id": "sv2-72",
+    "name": "Pincurchin",
+    "pokedexNumber": 871,
+    "pokedexNumbers": [
+      871
+    ],
+    "set": "Paldea Evolved",
+    "setId": "sv2",
+    "series": "Scarlet & Violet",
+    "number": "72",
+    "rarity": "Common",
+    "publishedAt": "2023-06-09",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv2/72.png",
+      "large": "https://images.pokemontcg.io/sv2/72_hires.png"
+    }
+  },
+  {
+    "id": "sv3-40",
+    "name": "Larvesta",
+    "pokedexNumber": 636,
+    "pokedexNumbers": [
+      636
+    ],
+    "set": "Obsidian Flames",
+    "setId": "sv3",
+    "series": "Scarlet & Violet",
+    "number": "40",
+    "rarity": "Common",
+    "publishedAt": "2023-08-11",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3/40.png",
+      "large": "https://images.pokemontcg.io/sv3/40_hires.png"
+    }
+  },
+  {
+    "id": "sv3-81",
+    "name": "Clefairy",
+    "pokedexNumber": 35,
+    "pokedexNumbers": [
+      35
+    ],
+    "set": "Obsidian Flames",
+    "setId": "sv3",
+    "series": "Scarlet & Violet",
+    "number": "81",
+    "rarity": "Common",
+    "publishedAt": "2023-08-11",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3/81.png",
+      "large": "https://images.pokemontcg.io/sv3/81_hires.png"
+    }
+  },
+  {
+    "id": "sv3-97",
+    "name": "Sinistea",
+    "pokedexNumber": 854,
+    "pokedexNumbers": [
+      854
+    ],
+    "set": "Obsidian Flames",
+    "setId": "sv3",
+    "series": "Scarlet & Violet",
+    "number": "97",
+    "rarity": "Common",
+    "publishedAt": "2023-08-11",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3/97.png",
+      "large": "https://images.pokemontcg.io/sv3/97_hires.png"
+    }
+  },
+  {
+    "id": "sv3-170",
+    "name": "Lillipup",
+    "pokedexNumber": 506,
+    "pokedexNumbers": [
+      506
+    ],
+    "set": "Obsidian Flames",
+    "setId": "sv3",
+    "series": "Scarlet & Violet",
+    "number": "170",
+    "rarity": "Common",
+    "publishedAt": "2023-08-11",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3/170.png",
+      "large": "https://images.pokemontcg.io/sv3/170_hires.png"
+    }
+  },
+  {
+    "id": "sv3pt5-81",
+    "name": "Magnemite",
+    "pokedexNumber": 81,
+    "pokedexNumbers": [
+      81
+    ],
+    "set": "151",
+    "setId": "sv3pt5",
+    "series": "Scarlet & Violet",
+    "number": "81",
+    "rarity": "Common",
+    "publishedAt": "2023-09-22",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3pt5/81.png",
+      "large": "https://images.pokemontcg.io/sv3pt5/81_hires.png"
+    }
+  },
+  {
+    "id": "sv3pt5-82",
+    "name": "Magneton",
+    "pokedexNumber": 82,
+    "pokedexNumbers": [
+      82
+    ],
+    "set": "151",
+    "setId": "sv3pt5",
+    "series": "Scarlet & Violet",
+    "number": "82",
+    "rarity": "Uncommon",
+    "publishedAt": "2023-09-22",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv3pt5/82.png",
+      "large": "https://images.pokemontcg.io/sv3pt5/82_hires.png"
+    }
+  },
+  {
+    "id": "sv4-34",
+    "name": "Octillery",
+    "pokedexNumber": 224,
+    "pokedexNumbers": [
+      224
+    ],
+    "set": "Paradox Rift",
+    "setId": "sv4",
+    "series": "Scarlet & Violet",
+    "number": "34",
+    "rarity": "Common",
+    "publishedAt": "2023-11-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv4/34.png",
+      "large": "https://images.pokemontcg.io/sv4/34_hires.png"
+    }
+  },
+  {
+    "id": "sv4-69",
+    "name": "Toxel",
+    "pokedexNumber": 848,
+    "pokedexNumbers": [
+      848
+    ],
+    "set": "Paradox Rift",
+    "setId": "sv4",
+    "series": "Scarlet & Violet",
+    "number": "69",
+    "rarity": "Common",
+    "publishedAt": "2023-11-03",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv4/69.png",
+      "large": "https://images.pokemontcg.io/sv4/69_hires.png"
+    }
+  },
+  {
+    "id": "sv4-211",
+    "name": "Aipom",
+    "pokedexNumber": 190,
+    "pokedexNumbers": [
+      190
+    ],
+    "set": "Paradox Rift",
+    "setId": "sv4",
+    "series": "Scarlet & Violet",
+    "number": "211",
+    "rarity": "Illustration Rare",
+    "publishedAt": "2023-11-03",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv4/211.png",
+      "large": "https://images.pokemontcg.io/sv4/211_hires.png"
+    }
+  },
+  {
+    "id": "clv-004",
+    "name": "Paras",
+    "pokedexNumber": 46,
+    "pokedexNumbers": [
+      46
+    ],
+    "set": "Pokémon Trading Card Game Classic—Venusaur",
+    "setId": "clv",
+    "series": "Other",
+    "number": "004",
+    "rarity": "No Rarity",
+    "publishedAt": "2023-11-17",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://pkmncards.com/wp-content/uploads/clv_en_004-paras.jpg",
+      "large": "https://pkmncards.com/wp-content/uploads/clv_en_004-paras.jpg"
+    }
+  },
+  {
+    "id": "sv5-136",
+    "name": "Minccino",
+    "pokedexNumber": 572,
+    "pokedexNumbers": [
+      572
+    ],
+    "set": "Temporal Forces",
+    "setId": "sv5",
+    "series": "Scarlet & Violet",
+    "number": "136",
+    "rarity": "Common",
+    "publishedAt": "2024-03-22",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv5/136.png",
+      "large": "https://images.pokemontcg.io/sv5/136_hires.png"
+    }
+  },
+  {
+    "id": "sv6-56",
+    "name": "Froakie",
+    "pokedexNumber": 656,
+    "pokedexNumbers": [
+      656
+    ],
+    "set": "Twilight Masquerade",
+    "setId": "sv6",
+    "series": "Scarlet & Violet",
+    "number": "56",
+    "rarity": "Common",
+    "publishedAt": "2024-05-24",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv6/56.png",
+      "large": "https://images.pokemontcg.io/sv6/56_hires.png"
+    }
+  },
+  {
+    "id": "sv7-43",
+    "name": "Chewtle",
+    "pokedexNumber": 833,
+    "pokedexNumbers": [
+      833
+    ],
+    "set": "Stellar Crown",
+    "setId": "sv7",
+    "series": "Scarlet & Violet",
+    "number": "43",
+    "rarity": "Common",
+    "publishedAt": "2024-09-13",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv7/43.png",
+      "large": "https://images.pokemontcg.io/sv7/43_hires.png"
+    }
+  },
+  {
+    "id": "sv7-102",
+    "name": "Meltan",
+    "pokedexNumber": 808,
+    "pokedexNumbers": [
+      808
+    ],
+    "set": "Stellar Crown",
+    "setId": "sv7",
+    "series": "Scarlet & Violet",
+    "number": "102",
+    "rarity": "Common",
+    "publishedAt": "2024-09-13",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv7/102.png",
+      "large": "https://images.pokemontcg.io/sv7/102_hires.png"
+    }
+  },
+  {
+    "id": "sv8-138",
+    "name": "Applin",
+    "pokedexNumber": 840,
+    "pokedexNumbers": [
+      840
+    ],
+    "set": "Surging Sparks",
+    "setId": "sv8",
+    "series": "Scarlet & Violet",
+    "number": "138",
+    "rarity": "Common",
+    "publishedAt": "2024-11-08",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv8/138.png",
+      "large": "https://images.pokemontcg.io/sv8/138_hires.png"
+    }
+  },
+  {
+    "id": "sv9-9",
+    "name": "Karrablast",
+    "pokedexNumber": 588,
+    "pokedexNumbers": [
+      588
+    ],
+    "set": "Journey Together",
+    "setId": "sv9",
+    "series": "Scarlet & Violet",
+    "number": "9",
+    "rarity": "Common",
+    "publishedAt": "2025-03-28",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv9/9.png",
+      "large": "https://images.pokemontcg.io/sv9/9_hires.png"
+    }
+  },
+  {
+    "id": "sv10-21",
+    "name": "Smoliv",
+    "pokedexNumber": 928,
+    "pokedexNumbers": [
+      928
+    ],
+    "set": "Destined Rivals",
+    "setId": "sv10",
+    "series": "Scarlet & Violet",
+    "number": "21",
+    "rarity": "Common",
+    "publishedAt": "2025-05-30",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/sv10/21.png",
+      "large": "https://images.pokemontcg.io/sv10/21_hires.png"
+    }
+  },
+  {
+    "id": "zsv10pt5-141",
+    "name": "Klinklang",
+    "pokedexNumber": 599,
+    "pokedexNumbers": [
+      599
+    ],
+    "set": "Black Bolt",
+    "setId": "zsv10pt5",
+    "series": "Scarlet & Violet",
+    "number": "141",
+    "rarity": "Illustration Rare",
+    "publishedAt": "2025-07-18",
+    "artist": "Yuka Morii",
+    "owned": false,
+    "image": {
+      "small": "https://images.pokemontcg.io/zsv10pt5/141.png",
+      "large": "https://images.pokemontcg.io/zsv10pt5/141_hires.png"
+    }
+  },
+  {
+    "id": "rsv10pt5-70",
+    "name": "Durant",
+    "pokedexNumber": 632,
+    "pokedexNumbers": [
+      632
+    ],
+    "set": "White Flare",
+    "setId": "rsv10pt5",
+    "series": "Scarlet & Violet",
+    "number": "70",
+    "rarity": "Uncommon",
+    "publishedAt": "2025-07-18",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/rsv10pt5/70.png",
+      "large": "https://images.pokemontcg.io/rsv10pt5/70_hires.png"
+    }
+  },
+  {
+    "id": "me1-52",
+    "name": "Helioptile",
+    "pokedexNumber": 694,
+    "pokedexNumbers": [
+      694
+    ],
+    "set": "Mega Evolution",
+    "setId": "me1",
+    "series": "Mega Evolution",
+    "number": "52",
+    "rarity": "Common",
+    "publishedAt": "2025-09-26",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/me1/52.png",
+      "large": "https://images.pokemontcg.io/me1/52_hires.png"
+    }
+  },
+  {
+    "id": "me2-9",
+    "name": "Nymble",
+    "pokedexNumber": 919,
+    "pokedexNumbers": [
+      919
+    ],
+    "set": "Phantasmal Flames",
+    "setId": "me2",
+    "series": "Mega Evolution",
+    "number": "9",
+    "rarity": "Common",
+    "publishedAt": "2025-11-14",
+    "artist": "Yuka Morii",
+    "owned": true,
+    "image": {
+      "small": "https://images.pokemontcg.io/me2/9.png",
+      "large": "https://images.pokemontcg.io/me2/9_hires.png"
+    }
+  }
+]
